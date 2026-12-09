@@ -2,7 +2,7 @@
 
 - **Conta:** @sarcarnautas
 - **Nicho:** só meme e humor (shitpost)
-- **Atualizado:** 2026-12-09
+- **Atualizado:** 2026-12-09 11:23
 - **Fonte:** conversa no Instagram Direct entre @gs_vinibr (pessoal) e @sarcarnautas, com posts de exemplo compartilhados por Vinícius em 2026-12-09.
 
 ## O que é o humor do @sarcarnautas
@@ -42,6 +42,38 @@ Humor brasileiro de internet: absurdo, sem contexto, sem explicação. A graça 
 - Carrossel com legenda curta: "bom dia humildes respondem".
 - 2.363 curtidas, 56 comentários.
 - Lição: saudação simples + imagem absurda funciona como série diária.
+
+## Novos exemplos (2026-12-09, 11h20)
+
+### 5. Legenda "." + texto de celebridade — @macacokkkkkk.v3
+- Post: https://www.instagram.com/p/DgpYPOiJDFE/
+- Imagem, legenda só "." seguida de texto em inglês sobre Jennie e Harry Styles.
+- 840 curtidas, 7 comentários.
+- Lição: o padrão "." + texto de celebridade desconectado se repete (mesmo do @linc.posting). É um formato, não um acidente.
+
+### 6. Legenda de vida real — @etlandiatv
+- Post: https://www.instagram.com/p/Dglwo2xSmKW/
+- Imagem, legenda: "Lembrei que roubaram minha marmita no dia que levei bife de mistura...."
+- 19.704 curtidas, 253 comentários — o mais curtido do lote.
+- Lição: legenda curta em português do dia a dia, com uma história besta e específica (marmita, bife de mistura), funciona muito bem.
+
+### 7. Legenda "." + texto de celebridade — @linc.posting
+- Post: https://www.instagram.com/p/DgbrZ6QT1mu/
+- Imagem, legenda só "." seguida de texto sobre a Rosé no Met Gala.
+- 452 curtidas, 3 comentários.
+- Lição: mesmo formato do exemplo 5. Repetir o formato em contas diferentes confirma que ele é o padrão do humor.
+
+### 8. Legenda de uma palavra — @etlandiatv
+- Post: https://www.instagram.com/p/Dgbe1wcyd3P/
+- Imagem, legenda: "Huuuum".
+- 2.240 curtidas, 47 comentários.
+- Lição: uma palavra só basta quando a imagem carrega o resto.
+
+### 9. Legenda curta e direta — @braziliian_pics
+- Post: https://www.instagram.com/p/DgoWNBgOGiT/
+- Imagem, legenda: "é foda".
+- 5.255 curtidas, 35 comentários.
+- Lição: duas palavras em português, sem filtro, fecham o post.
 
 ## Como usar esta base
 
