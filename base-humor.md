@@ -15,7 +15,7 @@ Humor brasileiro de internet: absurdo, sem contexto, sem explicação. A graça 
 2. **Legenda mínima ou desconectada.** Ou não tem legenda, ou só ".", ou um texto que não tem nada a ver com a imagem. O desconexo é o ponto.
 3. **Absurdo sem contexto.** Prints, fotos e montagens sem sentido, sem setup, sem punchline. "Sem contexto nenhum" é o formato.
 4. **Tom brasileiro e direto.** Gíria, zueira, "se riu, segue", "bom dia humildes". Nada de texto formal ou traduzido.
-5. **Evitar alta qualidade.** O visual é tosco, amador, de baixa qualidade — isso faz parte da piada, não é defeito. O formato principal são **prints falsos de conversas** (inventados, nunca conversas reais). Os temas são simples, do dia a dia: por exemplo, alguém que não sabe o que é preservativo — a ignorância é que gera o humor. Mal-entendido bobo, sem nada explícito. E o **português errado é mais natural**: erros de digitação, de gramática e de concordância, do jeito que o povo escreve de verdade no WhatsApp.
+5. **Evitar alta qualidade.** O visual é tosco, amador, de baixa qualidade — isso faz parte da piada, não é defeito. O formato principal são **prints falsos de conversas** (inventados, nunca conversas reais), sempre como **print simples em 480p, nunca foto do celular**. Os temas variam e são simples, do dia a dia: preservativo, Pix, CPF, chuveiro, Wi-Fi — qualquer coisa básica que alguém não sabe o que é, e a ignorância é que gera o humor. Mal-entendido bobo, sem nada explícito. E o **português errado é mais natural**: erros de digitação, de gramática e de concordância, do jeito que o povo escreve de verdade no WhatsApp.
 
 ## Exemplos de referência (enviados por Vinícius na DM, 2026-12-09)
 
