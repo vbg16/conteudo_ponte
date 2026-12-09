@@ -81,6 +81,40 @@ Humor brasileiro de internet: absurdo, sem contexto, sem explicação. A graça 
 - 85.264 curtidas, 765 comentários.
 - Lição: a graça é o exagero — falar que não gosta de ostentar e depois ostentar uma conquista minúscula (3 tomates) como se fosse coisa de milionário. Exceção à regra da legenda mínima: aqui a legenda explica o meme, e funciona porque a explicação faz parte da piada.
 
+## Novos exemplos (2026-12-09, prints enviados no chat principal)
+
+### 11. "Manda / obedeço" + flor — print de conversa
+- Conversa: "Quem vê pensa que manda" / "e não mando?" / "Manda" / "E eu obedeço" / "Calado" + figurinha de emoji com flor rosa "TOMA UMA FRO".
+- Lição: a conversa constrói uma disputa de autoridade e resolve com um agrado besta. O "Calado" seco antes da flor é o contraste que vende a piada.
+
+### 12. "Adotar o gatinho" — print de conversa
+- Foto de uma criatura preta e assustadora no sofá. Conversa: "pai a gente pode adotar esse gatinho?" / "a mãe dele morreu" / "pfff" / "Morreu de medo né".
+- Lição: o abismo entre o que a criança vê (um gatinho) e o que a foto mostra (um monstro). O fecho "morreu de medo né" é seco e perfeito.
+
+### 13. "Meu pão veio com um buraco" — print de conversa
+- Foto de uma mão segurando um pão com buraco e os pés da pessoa embaixo. Conversa: "Meu pão veio com um buraco" / "Mano" / "Que pe é esse" / "Tu é um alien?" / "Slk dog tu não tá puro".
+- Lição: a piada está no detalhe que ninguém estava procurando — todo mundo ignora o pão e foca nos pés. O desvio é o formato.
+
+### 14. "Não consigo nem dormir direito" — foto
+- Foto de uma cama com mancha de suor no formato de um corpo deitado, como silhueta de cena de crime. Texto: "Não consigo nem dormir direito nesse crlh".
+- Lição: humor visual imediato — o calor é tão grande que o corpo fica impresso na cama. A imagem prova o exagero sozinha.
+
+### 15. "Me lembrou essa foto" — print de conversa
+- Foto de visualização única respondida com a foto de um sutiã branco: "Me lembrou essa foto" / "Desculpa mas lembrou demais kkkkkk" / "Vamos na soverteria amanhã?".
+- Lição: constrangimento seguido de fuga — a comparação fica no ar e o assunto muda do nada. O desvio brusco é a piada.
+
+### 16. "Eu sou gostosa, preciso saber matemática?" — print de conversa
+- Conversa às 23:59: "mlk" / "eu sou gostosa" / "tenho um bundao" / "vc acha q eu preciso" / "saber matemática?".
+- Lição: ignorância confiante como ostentação — a beleza é apresentada como substituta da matemática. O "mlk" e o horário dão o tom de conversa de madrugada.
+
+### 17. "Para de ser tão frio cmg" — print de conversa
+- Fundo de pentagrama com texto em latim. Uma pessoa soletra "PARA DE SER TAO FRIO CMG" palavra por mensagem; a outra entende "PARA" como tchau: "Tu falou tchau" / "MAS N É PRA VC FALAR TCHAU" / "FICA E FALA CMG" / "Seja mais gay" / "Que vontade de dar o cu".
+- Lição: mal-entendido + correção dramática + soco final, tudo sobre um fundo de ritual demoníaco. O visual satânico tratando uma DR como cerimônia fecha o absurdo.
+
+### 18. "Adore a cebola" — print de conversa
+- "Pronto já coloquei no fogo e agora o que eu faço?" / "Adore a cebola" / foto de alguém ajoelhado adorando uma cebola no chão da cozinha / "E agora?" / "Nilton vai pro inferno 😡".
+- Lição: interpretação literal levada ao extremo — a pessoa obedece e adora a cebola de verdade, e a condenação solene ("vai pro inferno") trata a bobagem como pecado.
+
 ## Como usar esta base
 
 - Todo post novo do @sarcarnautas deve caber em uma destas 4 regras.
