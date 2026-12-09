@@ -1,29 +1,23 @@
-# Estúdio de Estampas
+# Conteúdo — ponte Mimo ↔ ChatGPT
 
-Sistema de diretrizes para desenvolver estampas originais, editáveis e vetoriais, com o Figma como ambiente de produção.
+Repositório compartilhado entre o Mimo e o ChatGPT para criar conteúdo para o Instagram @gs_vinibr.
 
-## Especificação completa
+## Como funciona
 
-Consulte [Estúdio de Estampas — Figma Vector Design System](docs/estudio-de-estampas.md). O documento preserva integralmente as 29 seções do texto fornecido, incluindo briefing, modos de operação, construção vetorial, organização no Figma, validação e preparação para impressão.
+1. **Mimo cria** — peça aqui no chat (ou no WhatsApp): legenda, roteiro de reels, ideias de posts. Eu salvo o arquivo aqui, nesta pasta.
+2. **ChatGPT continua** — abra este repositório no ChatGPT e peça para revisar, criar variações ou continuar de onde parou. Ele lê os mesmos arquivos.
+3. **Volta para o Mimo** — cole aqui o que o ChatGPT fez, ou me diga o arquivo, que eu adapto, crio a imagem no Canva e publico ou agendo no Instagram.
 
-## Como usar
+Não é automático: os dois leem e escrevem nos mesmos arquivos, e você é quem leva o conteúdo de um para o outro.
 
-1. Leia a especificação e escolha um dos modos de operação M01–M12.
-2. Defina o briefing, as referências, a aplicação e os requisitos gráficos.
-3. Desenvolva e aprove a direção artística conforme o fluxo documentado.
-4. Construa a arte no Figma com ferramentas e permissões compatíveis.
-5. Valide a estrutura vetorial, a aparência, a editabilidade e os arquivos de entrega.
+## Pastas
 
-## Conexão com o Figma
+- `ideias/` — ideias de posts e reels, uma por arquivo, com tema, formato e gancho.
+- `roteiros/` — roteiros prontos de reels, com tempo, fala e sugestão de cena.
+- `legendas/` — legendas prontas para copiar e colar no Instagram.
 
-O repositório inclui um plugin local para criar o briefing e a área master e inspecionar a estrutura da seleção no Figma Design.
+## Regras dos arquivos
 
-Consulte [instalação, uso, testes e limitações](docs/conexao-figma.md). Não exige token nem servidor. A construção artística e a validação final descritas na especificação continuam sendo etapas do projeto.
-
-## Padrões de cor, composição e referências
-
-- [Pesquisa inicial e fontes consultadas](docs/padroes/pesquisa.md).
-- [Padrão do estúdio v0.1 — proposta para avaliação](docs/padroes/padrao-do-estudio.md).
-- [Acervo de referências selecionadas pelo usuário](referencias/README.md).
-
-As escolhas visuais ainda serão calibradas pelo acervo. A ideia do cacto está pausada e não define o padrão do estúdio.
+- Um arquivo por conteúdo, nome em minúsculas com `-`, ex.: `reels-futebol-30s.md`.
+- No topo de cada arquivo: data, rede (Instagram), status (`rascunho`, `pronto`, `publicado`).
+- Nada de senhas ou dados pessoais aqui — só conteúdo.
