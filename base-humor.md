@@ -75,6 +75,12 @@ Humor brasileiro de internet: absurdo, sem contexto, sem explicação. A graça 
 - 5.255 curtidas, 35 comentários.
 - Lição: duas palavras em português, sem filtro, fecham o post.
 
+### 10. Legenda que explica o meme — @jakesurtado
+- Post: https://www.instagram.com/p/Df5rXzRtplK/
+- Imagem: cavalo marrom com carinha debochada, olho meio fechado. Em cima: "Não gosto de me gabar, nem ostentar". Embaixo: "Mas hoje comprei 3 tomate".
+- 85.264 curtidas, 765 comentários.
+- Lição: a graça é o exagero — falar que não gosta de ostentar e depois ostentar uma conquista minúscula (3 tomates) como se fosse coisa de milionário. Exceção à regra da legenda mínima: aqui a legenda explica o meme, e funciona porque a explicação faz parte da piada.
+
 ## Como usar esta base
 
 - Todo post novo do @sarcarnautas deve caber em uma destas 4 regras.
